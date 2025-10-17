@@ -1,0 +1,34 @@
+# Root ignore rules for the NASA-PROJECT repo
+
+# Dependencies
+client/node_modules/
+server/node_modules/
+
+# Builds and caches
+client/build/
+client/.cache/
+server/dist/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env and local config
+.env
+.env.*
+.vscode/
+.cursor/
+.agent-tools/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Test/coverage
+coverage/
+
+# Swap files
+*.swp
+*.swo
